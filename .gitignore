@@ -1,0 +1,5 @@
+# 根目录总览：子目录仍有各自 .gitignore（如 backend/frontend）
+**/application-local.properties
+.DS_Store
+Thumbs.db
+*.log
