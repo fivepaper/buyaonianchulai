@@ -26,8 +26,8 @@
 **克隆**（把远程仓库拷到本机，地址换成你们自己的）：
 
 ```bash
-git clone <仓库地址>
-cd admission-system
+git clone https://github.com/fivepaper/buyaonianchulai
+cd buyaonianchulai
 ```
 
 **开发前**先拉一下别人改过的代码：
